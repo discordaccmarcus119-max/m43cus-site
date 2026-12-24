@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://m43cus.com/sitemap.xml
